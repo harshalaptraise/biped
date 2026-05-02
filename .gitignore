@@ -1,0 +1,8 @@
+__pycache__/
+*.log
+*.env
+blog_post.md
+biped_stick_haq.png
+biped_walking_haq.gif
+haq_bezier.npz
+haq_trajectory.png
